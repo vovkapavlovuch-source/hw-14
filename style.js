@@ -112,7 +112,7 @@ console.log(getUsersWithEyeColor(users, 'blue'));
 // 3.Отримати масив імен користувачів за статтю (поле gender)
 
 const getUsersWithGender = (users, gender) => {
-    const genders = users.filter(user => user.gender === gender);
+    const genders = users.filter(user => user.gender === gender).map(user => user.name);
     return genders;
 };
 
